@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <rect width="320" height="220" fill="#ffffff"/>
+
+  <rect id="source" data-diagram-role="component" x="28" y="52" width="78" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect id="target" data-diagram-role="component" x="120" y="100" width="116" height="72" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+
+  <path id="sticky-arrow" data-diagram-role="arrow" d="M 106 74 L 116 74 L 116 164 L 120 164" stroke="#1f2937" stroke-width="4" fill="none"/>
+</svg>

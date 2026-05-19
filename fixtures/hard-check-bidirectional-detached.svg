@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#1f2937"/>
+    </marker>
+  </defs>
+
+  <rect width="320" height="220" fill="#ffffff"/>
+  <rect id="top" data-diagram-role="component" x="108" y="24" width="104" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect id="bottom" data-diagram-role="component" x="84" y="132" width="152" height="28" rx="8" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+
+  <path id="detached-bidirectional" data-diagram-role="arrow" d="M 188 82 L 188 132" stroke="#1f2937" stroke-width="3" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+</svg>

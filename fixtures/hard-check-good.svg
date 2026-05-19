@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <rect width="320" height="220" fill="#ffffff"/>
+
+  <rect id="left" data-diagram-role="component" x="20" y="40" width="90" height="48" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect id="right" data-diagram-role="component" x="210" y="40" width="90" height="48" rx="8" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+  <rect id="bottom" data-diagram-role="component" x="115" y="140" width="90" height="48" rx="8" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+
+  <path id="flow-a" data-diagram-role="arrow" d="M 110 64 L 160 64 L 160 140" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <path id="flow-b" data-diagram-role="arrow" d="M 160 188 L 160 205 L 255 205 L 255 88" stroke="#1f2937" stroke-width="3" fill="none"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "diagram-quality-review",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "A Codex skill for structured quality review of technical SVG diagrams.",
+  "scripts": {
+    "test": "node scripts/test-fixtures.mjs"
+  },
+  "keywords": [
+    "codex-skill",
+    "svg",
+    "diagram",
+    "quality-review"
+  ],
+  "license": "MIT"
+}
